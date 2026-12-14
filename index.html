@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rutina Cero · Automatización que te devuelve tu tiempo</title>
+  <meta name="description" content="Automatizamos reportes de Excel, limpieza de datos, bots de Telegram y la configuración de correo para que tus mensajes no caigan en spam. Diagnóstico de correo gratis.">
+  <link rel="icon" href="img/favicon.png">
+  <meta property="og:title" content="Rutina Cero · Automatización que te devuelve tu tiempo">
+  <meta property="og:description" content="Diagnostica gratis si tus correos caen en spam y automatiza las tareas repetitivas de tu negocio.">
+  <meta property="og:image" content="img/logo-256.png">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="barra">
+    <a class="marca" href="#inicio"><img src="img/logo-256.png" alt="" width="36" height="36"><span>RUTINA <b>CERO</b></span></a>
+    <nav>
+      <a href="#diagnostico">Diagnóstico gratis</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#portafolio">Portafolio</a>
+      <a class="boton chico" href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <section class="heroe">
+      <div class="contenedor">
+        <p class="etiqueta">Automatización para negocios pequeños y profesionales</p>
+        <h1>Tu talento vale demasiado para gastarlo en <span class="tachado">copiar y pegar</span>.</h1>
+        <p class="bajada">Convertimos las tareas repetitivas de tu negocio (reportes, hojas de cálculo, avisos, correos) en procesos que se hacen solos. Tú decides; lo repetitivo, que lo haga una máquina.</p>
+        <div class="acciones">
+          <a class="boton" href="#diagnostico">¿Tus correos caen en spam? Diagnóstico gratis</a>
+          <a class="boton secundario" href="#servicios">Ver servicios y precios</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="diagnostico" class="seccion clara">
+      <div class="contenedor estrecho">
+        <h2>¿Tus correos llegan… o terminan en spam?</h2>
+        <p>Desde 2024, Gmail y Yahoo rechazan o esconden los correos de dominios que no tienen bien configurados tres registros: <b>SPF</b>, <b>DKIM</b> y <b>DMARC</b>. Escribe tu dominio y revísalo en segundos.</p>
+        <form id="form-diagnostico" class="diagnostico" autocomplete="off">
+          <label for="dominio" class="oculto">Tu dominio</label>
+          <input id="dominio" name="dominio" type="text" inputmode="url" placeholder="miempresa.com" required>
+          <button class="boton" type="submit">Revisar mi dominio</button>
+        </form>
+        <p class="nota">La revisión se hace en tu navegador con consultas DNS públicas. No guardamos tu dominio ni ningún dato.</p>
+        <div id="resultado" class="resultado" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="servicios" class="seccion">
+      <div class="contenedor">
+        <h2>Lo que podemos quitarte de encima</h2>
+        <p class="sub">Paquetes con precio fijo y alcance claro. Precios en dólares (USD).</p>
+        <div class="tarjetas">
+          <article class="tarjeta">
+            <h3>Correo que sí llega</h3>
+            <p>Configuramos SPF, DKIM y DMARC para que tus correos dejen de caer en spam. Te damos los registros exactos y comprobamos el resultado.</p>
+            <p class="precio">desde <b>35 USD</b> · 1 día</p>
+          </article>
+          <article class="tarjeta">
+            <h3>Reportes automáticos</h3>
+            <p>Tus archivos de Excel, CSV o de tu sistema se unen, se limpian y se convierten en un reporte con indicadores y gráficas, en segundos.</p>
+            <p class="precio">desde <b>60 USD</b> · 3 días</p>
+          </article>
+          <article class="tarjeta">
+            <h3>Datos limpios y sin duplicados</h3>
+            <p>Unificamos nombres, teléfonos, correos y fechas, y unimos registros repetidos aunque estén escritos distinto. Lo dudoso se marca, no se adivina.</p>
+            <p class="precio">desde <b>40 USD</b> · 2 días</p>
+          </article>
+          <article class="tarjeta">
+            <h3>Bots de Telegram</h3>
+            <p>Avisos al instante de pedidos, formularios o pagos, y botones para aprobar o rechazar desde el celular.</p>
+            <p class="precio">desde <b>80 USD</b> · 4 días</p>
+          </article>
+          <article class="tarjeta">
+            <h3>Errores corregidos</h3>
+            <p>Encontramos por qué falla tu script de Python o JavaScript, lo corregimos y lo demostramos con una prueba automática.</p>
+            <p class="precio">desde <b>30 USD</b> · 1 día</p>
+          </article>
+          <article class="tarjeta">
+            <h3>Facturas del SAT a Excel</h3>
+            <p>Leemos cientos de facturas XML (CFDI) y las convertimos en un Excel ordenado por cliente, proveedor y mes, con IVA y totales listos para tu contador.</p>
+            <p class="precio">desde <b>45 USD</b> · 2 días</p>
+          </article>
+          <article class="tarjeta">
+            <h3>De PDF a Excel</h3>
+            <p>Estados de cuenta, cotizaciones o listas de precios en PDF pasan a una hoja de cálculo con columnas limpias, sin copiar a mano renglón por renglón.</p>
+            <p class="precio">desde <b>35 USD</b> · 2 días</p>
+          </article>
+          <article class="tarjeta">
+            <h3>Recordatorios de cobro automáticos</h3>
+            <p>Desde tu hoja de clientes, cada quien recibe por correo un recordatorio amable antes y después de su fecha de pago. Tú solo marcas quién ya pagó.</p>
+            <p class="precio">desde <b>70 USD</b> · 4 días</p>
+          </article>
+          <article class="tarjeta">
+            <h3>Hojas de cálculo a la medida</h3>
+            <p>Plantillas en Excel o Google Sheets con fórmulas, tablas dinámicas, listas desplegables y validaciones para que nadie capture mal un dato.</p>
+            <p class="precio">desde <b>30 USD</b> · 2 días</p>
+          </article>
+          <article class="tarjeta destacada">
+            <h3>¿Otra tarea repetitiva?</h3>
+            <p>Cuéntanos qué te quita tiempo cada semana. Te respondemos gratis, por escrito, cómo la automatizaríamos y cuánto costaría.</p>
+            <p class="precio"><a href="#contacto">Escríbenos →</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion clara">
+      <div class="contenedor">
+        <h2>Cómo trabajamos, y por qué no corres ningún riesgo</h2>
+        <ol class="pasos">
+          <li><b>Primero entendemos.</b> Antes de empezar te explicamos por escrito qué haremos, cuánto cuesta y cuándo estará listo.</li>
+          <li><b>Nunca te pedimos contraseñas.</b> Te damos instrucciones exactas y comprobamos el resultado desde fuera. Tus cuentas no salen de tus manos.</li>
+          <li><b>Entregas pequeñas y comprobables.</b> Ves avances reales y cada entrega incluye cómo verificar que funciona.</li>
+          <li><b>Calidad medible.</b> Cada entrega pasa por pruebas automáticas antes de llegar a ti.</li>
+          <li><b>Transparencia total.</b> Usamos inteligencia artificial para trabajar más rápido y a mejor precio, siempre con revisión y pruebas.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="portafolio" class="seccion">
+      <div class="contenedor">
+        <h2>Portafolio</h2>
+        <p class="sub">Los proyectos 1 y 2 usan datos de ejemplo ficticios; el 3 es nuestro propio sistema en funcionamiento.</p>
+        <div class="galeria">
+          <figure><img src="img/proyecto-reporte.jpg" alt="Reporte de ventas automático en Excel: tres archivos desordenados convertidos en un reporte con gráfica" loading="lazy"><figcaption>Reporte de ventas automático en Excel</figcaption></figure>
+          <figure><img src="img/proyecto-clientes.jpg" alt="Limpieza y unión de bases de clientes: de 192 registros a 140 clientes únicos" loading="lazy"><figcaption>Limpieza y unión de bases de clientes</figcaption></figure>
+          <figure><img src="img/proyecto-sistema.jpg" alt="Diagrama del sistema de automatización con aprobación desde Telegram" loading="lazy"><figcaption>Sistema de automatización con aprobación desde el celular</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion clara">
+      <div class="contenedor estrecho">
+        <h2>Preguntas frecuentes</h2>
+        <details><summary>¿Necesitan acceso a mis cuentas?</summary><p>No. Trabajamos con los archivos que nos envías y te damos instrucciones exactas para lo que haya que configurar en tus cuentas. Así nunca compartes contraseñas.</p></details>
+        <details><summary>¿Cómo nos comunicamos?</summary><p>Por escrito, por correo o por el chat de la plataforma donde nos contrates (Workana o Fiverr). Todo queda documentado.</p></details>
+        <details><summary>¿Mis datos están seguros?</summary><p>Usamos tus archivos solo para tu proyecto y los borramos al terminar si lo pides. Si son confidenciales, puedes enviarnos una muestra con datos cambiados.</p></details>
+        <details><summary>¿Cómo pago?</summary><p>Por ahora a través de Workana o Fiverr, que protegen tu pago hasta que apruebas la entrega. Pronto también con pago en línea directo.</p></details>
+        <details><summary>¿Usan inteligencia artificial?</summary><p>Sí, como herramienta para trabajar más rápido. Todo lo que entregamos se revisa y se prueba antes de llegar a ti.</p></details>
+      </div>
+    </section>
+
+    <section id="contacto" class="seccion cierre">
+      <div class="contenedor estrecho">
+        <h2>Cuéntanos qué tarea te roba más tiempo</h2>
+        <p>Te respondemos gratis, por escrito, cómo la automatizaríamos y cuánto costaría. Si no te convence, no pierdes nada.</p>
+        <a class="boton grande" href="mailto:hola@rutinacero.net?subject=Quiero%20automatizar%20una%20tarea">hola@rutinacero.net</a>
+        <p class="lema">Menos rutina. Más tiempo para lo que importa.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>© 2026 Rutina Cero · <a href="mailto:hola@rutinacero.net">hola@rutinacero.net</a></p>
+      <p>Esta página no usa cookies ni rastreadores. El diagnóstico de correo se ejecuta en tu navegador y no guarda datos.</p>
+    </div>
+  </footer>
+
+  <script src="diagnostico.js"></script>
+</body>
+</html>
